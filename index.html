@@ -4,83 +4,95 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>Odin landing page</title>
+    <title>Odin Landing Page</title>
   </head>
+
   <body>
-    <div class="main">
-      <div class="header">
-        <div class="list">
-          <div class="logo">
-            <a href="#">Header Logo</a>
+    <header class="header">
+      <nav class="list">
+        <div class="logo">
+          <a href="#">Header Logo</a>
+        </div>
+
+        <ul class="header-link">
+          <li><a href="#">Header link one</a></li>
+          <li><a href="#">Header link two</a></li>
+          <li><a href="#">Header link three</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero">
+        <div class="awesome">
+          <h1 class="heading">This website is awesome</h1>
+
+          <p class="para">
+            This website has some subtext that goes here under the main title.
+            It's a smaller font and the color is lower contrast.
+          </p>
+
+          <button class="btn">Sign up</button>
+        </div>
+
+        <div class="image">
+          <p>This is a placeholder for an image</p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="information">
+        <h2 class="heading-info">Some random information.</h2>
+
+        <div class="info-container">
+          <div class="info first-info">
+            <div class="box"></div>
+            <p>This is some subtext under an illustration or image.</p>
           </div>
-          <ul class="header-link">
-            <li><a href="#">header link one</a></li>
-            <li><a href="#">header link two</a></li>
-            <li><a href="#">header link three</a></li>
-          </ul>
-        </div>
-        <div class="hero">
-          <div class="awesome">
-            <h1 class="heading">This website is awesome</h1>
-            <p class="para">
-              This website has some subtext that goes here under the main title.
-              It's a smaller font and the color is lower contrast
-            </p>
-            <button class="btn">sign up</button>
+
+          <div class="info second-info">
+            <div class="box"></div>
+            <p>This is some subtext under an illustration or image.</p>
           </div>
 
-          <div class="image">
-            <p>This is a placeholder for an image</p>
+          <div class="info third-info">
+            <div class="box"></div>
+            <p>This is some subtext under an illustration or image.</p>
+          </div>
+
+          <div class="info fourth-info">
+            <div class="box"></div>
+            <p>This is some subtext under an illustration or image.</p>
           </div>
         </div>
-      </div>
+      </section>
 
-      <div class="information">
-        <div class="first-info info">
-          <div class="box"></div>
-          <p>this is some subtext under an illustration or image</p>
-        </div>
-        <div class="second-info">
-          <div class="box"></div>
-          <p>this is some subtext under an illustration or image</p>
-        </div>
-
-        <div class="third-info">
-          <div class="box"></div>
-          <p>this is some subtext under an illustration or image</p>
-        </div>
-        <div class="fourth-info">
-          <div class="box"></div>
-          <p>this is some subtext under an illustration or image</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="quote testimonial">
-      <div>
-        <p>
-          This is an inspiring quote or a testimonial from a customer. Maybe
-          it's just filling up space, or maybe people will actually read it. Who
-          knows? All I know is that it looks nice.
-        </p>
-        -Thor, God of Thunder
-      </div>
-
-      <div class="cta">
-        <div class="cta-text">
-          <h3>call to action! It's time!</h3>
+      <section class="quote testimonial">
+        <blockquote>
           <p>
-            sign up for our product by clicking that button right over there
+            This is an inspiring quote or a testimonial from a customer. Maybe
+            it's just filling up space, or maybe people will actually read it.
+            Who knows? All I know is that it looks nice.
+          </p>
+          <footer>-Thor, God of Thunder</footer>
+        </blockquote>
+      </section>
+
+      <section class="cta">
+        <div class="cta-text">
+          <h2>Call to action! It's time!</h2>
+          <p>
+            Sign up for our product by clicking that button right over there.
           </p>
         </div>
-        <div class="cta-btn">
-          <button>sign up</button>
-        </div>
-      </div>
 
-      <footer class="footer">
-        <p>Copyright &copy; The Odin Project 2021</p>
-      </footer>
-    </div>
+        <div class="cta-btn">
+          <button>Sign up</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Copyright &copy; The Odin Project 2021</p>
+    </footer>
   </body>
 </html>
