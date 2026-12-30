@@ -87,8 +87,9 @@ a {
 
 .info-container {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
   justify-content: center;
+  align-content: center;
   gap: 16px;
 }
 
