@@ -94,6 +94,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 16px;
 }
 
 .info {
@@ -133,14 +134,12 @@ blockquote p {
   align-items: center;
   background-color: #3882f6;
   color: #f9faf8;
+  gap: 10px;
 }
 
 .cta-text {
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
-  align-content: center;
-  justify-content: center;
 }
 
 .btn-cta {
@@ -158,4 +157,7 @@ blockquote p {
 main {
   margin-bottom: 20px;
   padding: 32px;
+}
+h2 {
+  margin-bottom: auto;
 }
