@@ -50,13 +50,12 @@ a {
   font-size: 48px;
   color: #f9faf8;
   font-weight: 900;
-  margin-bottom: -6px;
 }
 
 .para {
   font-size: 18px;
   color: #e5e7eb;
-  margin-bottom: px;
+  margin-bottom: 6px;
 }
 
 .btn,
