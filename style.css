@@ -48,6 +48,7 @@ a {
   font-size: 48px;
   color: #f9faf8;
   font-weight: 900;
+  margin-bottom: 8px;
 }
 
 .para {
@@ -88,9 +89,10 @@ a {
 
 .info-container {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
 }
 
 .info {
