@@ -6,7 +6,7 @@ The purpose of this project was to practise HTML and CSS and get more familiar w
 
 ## Live Preview
 
-- **Live Website:** [Live link to odin landing page](YOUR_LIVE_WEBSITE_URL)
+- **Live Website:** [Live link to odin landing page](https://devloverpramod2028.github.io/odin-landing-page/)
 - **GitHub Repository:** [check repository](https://github.com/devloverpramod2028/odin-landing-page)
 
 ## About the Project
