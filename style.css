@@ -14,9 +14,9 @@ body {
 
 .list {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
-  padding: 12px;
+  padding: 12px 40px;
 }
 
 .logo {
@@ -97,26 +97,23 @@ a {
   flex-direction: column;
   align-items: center;
 }
-.testimonial {
-  background-color: #e5e7eb;
-  color: #1f2937;
-  font-style: italic;
-}
 .quote {
   display: flex;
   flex-direction: column;
   margin: 0 auto;
   padding: 64px;
-  width: 70%;
+  width: 100%;
+  background-color: #e5e7eb;
+  color: #1f2937;
 }
 
-blockquote p {
+.quote p {
   font-size: 36px;
   font-weight: 300;
   margin: 0;
 }
 
-blockquote footer {
+.quote footer {
   align-self: right;
   padding: 16px;
   font-weight: 800;
