@@ -1,15 +1,13 @@
 # odin-landing-page
 
-# Odin Landing Page
-
 This is a landing page project I built as part of [The Odin Project](https://www.theodinproject.com/) Foundations course.
 
 The purpose of this project was to practise HTML and CSS and get more familiar with using Flexbox to create different layouts.
 
 ## Live Preview
 
-- **Live Website:** [Add live link here](YOUR_LIVE_WEBSITE_URL)
-- **GitHub Repository:** [Add repository link here](https://github.com/devloverpramod2028/odin-landing-page)
+- **Live Website:** [Live link to odin landing page](YOUR_LIVE_WEBSITE_URL)
+- **GitHub Repository:** [check repository](https://github.com/devloverpramod2028/odin-landing-page)
 
 ## About the Project
 
